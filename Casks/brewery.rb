@@ -6,11 +6,11 @@ cask "brewery" do
     run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "brewery"], chdir: "."
   end
 
-  version "0.5.4"
+  version "0.5.5"
 
   on_macos do
     on_arm do
-      sha256 "e183f3d2072992afd0e294ebd9941d004862e41bee082f54fc2e34603489433e"
+      sha256 "ef833688a8199c0b5ac9c7c7c08f808fc4cc1022d76c314142e1d5782b357384"
       url "https://github.com/dillo/brewery/releases/download/v#{version}/brewery_#{version}_darwin_arm64.tar.gz"
     end
   end
